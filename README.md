@@ -194,9 +194,8 @@ Las APIs se integran directamente en la experiencia del usuario:
 
 ### 🏠 Home — El comienzo
 
-<!-- 📸 Sustituye esta línea por tu captura de la pantalla de Inicio -->
 <p align="center">
-  <img src="capturas/home.png" width="800"/>
+  <img src="https://github.com/user-attachments/assets/433bdee9-6440-42bc-879e-3d8d46f1cdca" width="800"/>
 </p>
 
 <p align="center">
@@ -207,9 +206,8 @@ Las APIs se integran directamente en la experiencia del usuario:
 
 ### 🎬 Explore — Descubrimiento interactivo
 
-<!-- 📸 Sustituye esta línea por tu captura de Explore -->
 <p align="center">
-  <img src="capturas/explore.png" width="800"/>
+  <img src="https://github.com/user-attachments/assets/10b623e3-8c1e-48b0-94d9-59548e011a4c" width="800"/>
 </p>
 
 <p align="center">
@@ -230,9 +228,8 @@ Las APIs se integran directamente en la experiencia del usuario:
 
 ### 🎧 Vibes — Recomendación emocional
 
-<!-- 📸 Sustituye esta línea por tu captura de Vibes -->
 <p align="center">
-  <img src="capturas/vibes.png" width="800"/>
+  <img src="https://github.com/user-attachments/assets/29007690-2439-4bb9-83b7-2e58ea421e33" width="800"/>
 </p>
 
 <p align="center">
@@ -253,9 +250,8 @@ Las APIs se integran directamente en la experiencia del usuario:
 
 ### 🍿 Result — El clímax
 
-<!-- 📸 Sustituye esta línea por tu captura de Result (la noche generada) -->
 <p align="center">
-  <img src="capturas/result.png" width="800"/>
+  <img src="https://github.com/user-attachments/assets/7b17b126-9722-4562-9451-d6d3f9a710d2" width="800"/>
 </p>
 
 <p align="center">
@@ -265,10 +261,8 @@ Las APIs se integran directamente en la experiencia del usuario:
 ---
 
 ### 📜 History — Tu historial
-
-<!-- 📸 Sustituye esta línea por tu captura del Historial -->
 <p align="center">
-  <img src="capturas/history.png" width="800"/>
+  <img src="https://github.com/user-attachments/assets/4ae7b18d-5b26-4f7c-b8de-5a53efa52d77" width="800"/>
 </p>
 
 <p align="center">
@@ -279,9 +273,8 @@ Las APIs se integran directamente en la experiencia del usuario:
 
 ### ⚙️ Docs — Detrás de cámaras
 
-<!-- 📸 Sustituye esta línea por tu captura de Docs -->
 <p align="center">
-  <img src="capturas/docs.png" width="800"/>
+  <img src="https://github.com/user-attachments/assets/ca5780c8-4fd5-4077-b687-f1e7bd3ab49f" width="800"/>
 </p>
 
 <p align="center">
@@ -370,6 +363,10 @@ Es una experiencia que:
 ---
 
 ## 👩‍💻 Quién está detrás
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d549c019-35bb-4af8-8e61-8d6885c6cd9b" width="200">
+</p>
 
 **Oumniya — Developer & Designer**
 
